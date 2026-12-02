@@ -1,6 +1,6 @@
-// Relance : service worker. Page et données d'exercices : réseau d'abord (mises à jour automatiques), cache si hors ligne.
+// Ossaïa : service worker. Page et données d'exercices : réseau d'abord (mises à jour automatiques), cache si hors ligne.
 // Images et polices : cache d'abord. Les données de l'utilisateur (localStorage) ne sont jamais touchées ici.
-const V = "relance-76c661c19c", CORE = ["./", "index.html", "vendor/preact-htm.js", "exercises.json", "manifest.webmanifest", "icons/icon-192.png", "icons/icon-512.png"];
+const V = "relance-5fcf3561fa", CORE = ["./", "index.html", "vendor/preact-htm.js", "exercises.json", "manifest.webmanifest", "icons/icon-192.png", "icons/icon-512.png"];
 self.addEventListener("install", e => { self.skipWaiting(); e.waitUntil(caches.open(V).then(c => c.addAll(CORE)).catch(() => {})); });
 self.addEventListener("activate", e => e.waitUntil((async () => {
   for (const k of await caches.keys()) if (k !== V && k !== "relance-img" && k !== "relance-fonts") await caches.delete(k);

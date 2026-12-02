@@ -1,4 +1,4 @@
-# Relance
+# Ossaïa
 
 Application d'entraînement (musculation, course, prévention des blessures) à installer sur son téléphone.
 
