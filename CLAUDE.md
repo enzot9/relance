@@ -9,11 +9,10 @@ Rules:
 - After modifying code, run `graphify update .` to keep the graph current (AST-only, no API cost).
 - A committed graphify-out/graph.json is rewritten whole on every build, so a large diff to it in a pull request is expected. Do not flag it as churn or suggest skipping the graph rebuild or its hooks.
 
-## Mes autres projets (carte globale)
+## Carte globale
 Si la commande `graphify` n'est pas installée, lis `graphify-out/GRAPH_REPORT.md`
 puis cherche dans `graphify-out/graph.json` (noms de fonctions, fichiers, liens).
 
-Mes autres apps et jeux ont aussi leur carte : Zenith (app Windows Tauri, enzot9/zenith), Ossaïa (app sport, enzot9/relance), My project (jeu Unity, enzot9/my-project), Grab to Steal (jeu Godot, enzot9/grab-to-steal).
-Quand une solution existe peut-être déjà dans l'un d'eux, et si la carte globale existe
-sur ce PC, cherche d'abord dedans : `graphify query "<question>" --graph ~/.graphify/global-graph.json`.
+Si la carte globale de mes projets existe sur ce PC, cherche d'abord dedans quand une
+solution existe peut-être déjà ailleurs : `graphify query "<question>" --graph ~/.graphify/global-graph.json`.
 <!-- zozo-autres-projets:fin -->
